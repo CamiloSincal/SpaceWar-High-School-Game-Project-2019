@@ -8,6 +8,8 @@
 - Presiona la flecha hacia arriba para disparar
 - Es posible coleccionar power-ups para escudos y mejoras
 
+**Puedes probarlo acá:** https://camilosincal.github.io/SpaceWar-High-School-Game-Project-2019/
+
 ### Descripción Técnica
 Este proyecto fue construido usando **Processing** (framework de código creativo basado en Java).
 
@@ -63,6 +65,9 @@ ProyectoLab/
 
 ### Technical Description
 This project was built using **Processing** (Java-based creative coding framework).
+
+**You can try it out here:** https://camilosincal.github.io/SpaceWar-High-School-Game-Project-2019/
+
 
 **Project Structure:**
 ```
